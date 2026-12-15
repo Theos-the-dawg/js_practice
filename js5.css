@@ -1,0 +1,17 @@
+body{font-family: Verdana, Geneva, Tahoma, sans-serif;font-size: 11pt; color: #202020;
+     background-color: #f8f8f8;}
+td {font-size: 11pt;background-color: #e0e0e0;padding: 5px;}
+@media  only screen and (max-width:992px) 
+{ @media only screen and (orientation: landscape)
+{ 
+    body {font-size: 20pt;}
+    td {font-size: 20pt;}
+    img {width: 240px; height: 180px;}
+    input {font-size: 20px;}
+    select {font-size: 20pt;}
+    input[type=radio] {width: 30px; height: 30px;}
+    input[type=checkbox] {}
+    
+}
+    
+}
