@@ -9,3 +9,7 @@
 33. **Find the slope** of the line passing through (R(-1, 5)) and (S(2, 14)). *(2 marks)*
 34. **Find the distance** between \(X(-3, -2)\) and \(Y(2, 10)\). *(2 marks)*
 35. **Equation of a Line:** Find the equation of the line passing through A(1, 4) with a slope of m = -3. Give your answer in standard form (Ax + By = C). *(2 marks)*
+
+
+
+
